@@ -5,8 +5,20 @@
 * If the interface will be used with a UVM register model, fill in the bus2reg() and reg2bus() functions.
 * User has to fill their own functionality into this file.
 
+### jtag_driver.svh
+* Driver class to be instantiated in the agent.
+
+### jtag_driver_bfm.sv
+* Bus functional model to convert transactions to protocol pin wiggles. Requires user to fill in functionality.
+
 ### jtag_macros.sv
 * Defines structs type packets and configuration variables which are used to pass data between classes, HDL, HVL and BFMs.
+
+### jtag_monitor.svh
+* Monitor class to be instantiated in the agent.
+
+### jtag_monitor_bfm.sv
+* Bus functional model to convert the protocol pin wiggles to transactions. Requires user to fill in functionality.
 
 ### jtag_random_sequence.svh
 * This file contains start sequence. Randomizes the transaction class fields and transfers it to sequencer. this is extended from jtag_sequence_base.
