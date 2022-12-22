@@ -27,5 +27,9 @@
 * Tells UVMF code generator to create exports/ports with the specified names and specified transaction
   types.  
 
+`type: predictor`  
+* util_component type is predictor.  
+
+
 
 
