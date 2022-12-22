@@ -5,10 +5,19 @@
   needs to implement the behavioral model within the generated predictor class.
 * The predictor to be used in our environment can optionally either be defined in the same YAML file as 
   the environment or in a separate file.  
-
-![predictor_yaml](https://user-images.githubusercontent.com/113416660/208812143-78f40a50-786d-4002-8cb2-a01ee2ae20a2.png)  
+  
 ```  
-                            jtag_utils.yaml  
+uvmf:
+  util_components:
+    jtag_predictor:
+      analysis_exports:  
+      - name: jtag_agent_b_ae  
+        type: 'jtag_transaction #()'  
+      analysis_ports:  
+      - name: jtag_sb_ap  
+        type: 'jtag_transaction #()'
+      type: predictor
+ 
 ```  
 
 `uvmf:`  
